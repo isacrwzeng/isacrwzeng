@@ -14,11 +14,11 @@ I explore how AI can turn ideas into software, films and interactive experiences
 
 **Viral Content Studio** / 爆款内容创作台
 
-[![Viral Content Studio — a local-first AI filmmaking workspace](assets/viral-content-studio.webp)](https://isaczeng.html2.link/#studio)
+[![Viral Content Studio — a local-first AI filmmaking workspace](assets/viral-content-studio.webp)](https://github.com/isacrwzeng/viral-content-studio)
 
 A local-first AI filmmaking workspace that brings reference analysis, storyboarding, media generation handoffs and post-production into one creative workflow.
 
-[Project showcase ↗](https://isaczeng.html2.link/#studio) · **Open-source edition in development**
+[Open-source repository ↗](https://github.com/isacrwzeng/viral-content-studio) · [Download ↗](https://github.com/isacrwzeng/viral-content-studio/releases/latest) · **MIT License**
 
 ### SELECTED WORKS
 
